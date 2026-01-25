@@ -5,3 +5,5 @@ media/
 static/
 templates/
 Train/ 
+*.png
+
